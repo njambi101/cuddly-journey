@@ -1,9 +1,13 @@
-import {  MoodBoardItem } from '../moodboard';
+import {  Input } from '../statehook';
 import { useState } from 'react';
-import React from 'react';
+import { Display } from '../statehook';
+import { Count } from '../statehook';
+import { ToggleButton } from '../statehook';
 import './App.css'
 
 function App() {
+
+ 
     function handleClick () {
       console.log("how are you")
     }
@@ -35,6 +39,10 @@ function App() {
     }
  return (
    <>
+     <ToggleButton />
+     <Count />
+     <Display />
+     <Input />
      <button onClick={handleClick}> click me</button>
      <h1>Hello</h1>
      <p>{count}</p>
@@ -48,9 +56,8 @@ function App() {
        <h2>Update User Age </h2>
        <input type="number" value={user.age} onChange={handleAgeChange} />
        <h2>Update name:</h2>
-       <input type="text" value={user.name} onChange={handleName}/>
+       <input type="text" value={user.name} onChange={handleName} />
      </div>
-     
    </>
  );
 }
