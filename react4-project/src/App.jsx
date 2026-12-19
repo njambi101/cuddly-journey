@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Display } from '../statehook';
 import { Count } from '../statehook';
 import { ToggleButton } from '../statehook';
+import { ToDoList } from '../statehook';
 import './App.css'
 
 function App() {
@@ -39,8 +40,10 @@ function App() {
     }
  return (
    <>
-     <ToggleButton />
-     <Count />
+     <ToDoList /> 
+     <ToggleButton /> <br />
+     <Count /> <br />
+     
      <Display />
      <Input />
      <button onClick={handleClick}> click me</button>
